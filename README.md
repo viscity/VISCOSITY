@@ -45,17 +45,24 @@
 
 <!-- ==================== 6. GitHub Stats (Compact & Clean) ==================== -->
 ## 📊 Contribution Graph
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=viscity&bg_color=06040e&color=f1916d&line=bd83b8&point=bd83b8&area=true&hide_border=true" alt="Contribution Graph" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=viscity&bg_color=06040e&color=f1916d&line=bd83b8&point=bd83b8&area=true&hide_border=true"
+    alt="Contribution Graph"
+    width="100%"
+  />
 </p>
 
-<table align="center">
-  <tr>
-    <td width="50%">
-      <img src="https://github-readme-streak-stats-two-beige.vercel.app?user=viscity&theme=javascript-dark&background=45%2C150536%2C520352&border=f1916d&stroke=f1916d&ring=bd83b8&fire=f1916d&currStreakLabel=f1916d&dates=ffffff" alt="GitHub Streak" />
-    </td>
-    <td width="50%">
-      <img src="https://profile-summary-card.vercel.app/api/cards/profile-details?username=viscity&theme=dracula" alt="Profile Summary Card" />
-    </td>
-  </tr>
-
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=viscity&theme=dark&background=150536&border=f1916d&stroke=f1916d&ring=bd83b8&fire=f1916d&currStreakLabel=f1916d&dates=ffffff"
+    alt="GitHub Streak"
+    width="49%"
+  />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=viscity&theme=dracula"
+    alt="Profile Summary Card"
+    width="49%"
+  />
+</p>
